@@ -29,7 +29,7 @@
 - **[rscode](https://github.com/rokartur/rscode)** ★ 14.9k (+8.9k): Полная переработка Visual Studio Code на языке Rust для максимальной производительности и безопасности памяти. [Разбор](https://reddyx.xyz/repo/rokartur-rscode)
 - **[opensky](https://github.com/saadkamal/opensky)** ★ 7.4k (+7.1k): Открывает приложения, кликает и печатает по голосовой или текстовой команде. [Разбор](https://reddyx.xyz/repo/saadkamal-opensky)
 - **[popost](https://github.com/PopostAI/popost)** ★ 8.8k (+6.7k): Вставляешь ссылку на популярный пост и получаешь редактируемый шаблон с тем же ритмом. [Разбор](https://reddyx.xyz/repo/popostai-popost)
-- **[DeskDive](https://github.com/lymvista/DeskDive)** ★ 5.4k (+5.9k): Агент, который управляет экраном в реальном времени. [Разбор](https://reddyx.xyz/repo/lymvista-deskdive)
+- **[DeskDive](https://github.com/lymvista/DeskDive)** ★ 5.4k (+5.4k): Агент, который управляет экраном в реальном времени. [Разбор](https://reddyx.xyz/repo/lymvista-deskdive)
 - **[rune](https://github.com/anomalyco/rune)** ★ 14k (+4.3k): Современный фреймворк для создания нативных кроссплатформенных интерфейсов на Rust с GPU-ускорением и реактивной архитектурой. [Разбор](https://reddyx.xyz/repo/anomalyco-rune)
 
 ## Видео и шортсы
@@ -149,5 +149,7 @@
 ## Предложить проект
 
 Открой issue со ссылкой и одной фразой, что проект делает. Чужой код проверяй перед запуском: аудит мы не проводим.
+
+Ещё от нас: [ai-github-trending](https://github.com/JQBer/ai-github-trending), [openrouter-free-models](https://github.com/JQBer/openrouter-free-models), [claude-code-starter](https://github.com/JQBer/claude-code-starter).
 
 <sub>Обновлено 2026-12-23. Звёзды по данным GitHub.</sub>

@@ -29,7 +29,7 @@
 - **[rscode](https://github.com/rokartur/rscode)** ★ 14.9k (+8.9k): A Visual Studio Code clone rewritten in Rust for native performance and memory safety. [Review](https://reddyx.xyz/en/repo/rokartur-rscode)
 - **[opensky](https://github.com/saadkamal/opensky)** ★ 7.4k (+7.1k): Opens applications, clicks and types by voice or text command. [Review](https://reddyx.xyz/en/repo/saadkamal-opensky)
 - **[popost](https://github.com/PopostAI/popost)** ★ 8.8k (+6.7k): Paste a link to a viral post and get an editable template with the same rhythm. [Review](https://reddyx.xyz/en/repo/popostai-popost)
-- **[DeskDive](https://github.com/lymvista/DeskDive)** ★ 5.4k (+5.9k): An agent that controls the screen in real time. [Review](https://reddyx.xyz/en/repo/lymvista-deskdive)
+- **[DeskDive](https://github.com/lymvista/DeskDive)** ★ 5.4k (+5.4k): An agent that controls the screen in real time. [Review](https://reddyx.xyz/en/repo/lymvista-deskdive)
 - **[rune](https://github.com/anomalyco/rune)** ★ 14k (+4.3k): Rune builds native desktop applications using platform UI APIs directly, no webviews, no Electron overhead. [Review](https://reddyx.xyz/en/repo/anomalyco-rune)
 
 ## Video and shorts
@@ -149,5 +149,7 @@
 ## Suggest a project
 
 Open an issue with a link and one sentence on what it does. Check third-party code before you run it: we do not audit it.
+
+More from us: [ai-github-trending](https://github.com/JQBer/ai-github-trending), [openrouter-free-models](https://github.com/JQBer/openrouter-free-models), [claude-code-starter](https://github.com/JQBer/claude-code-starter).
 
 <sub>Updated 2026-12-23. Star counts come from GitHub.</sub>
